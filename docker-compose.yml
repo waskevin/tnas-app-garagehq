@@ -1,0 +1,6 @@
+services:
+  garagehq:
+    image: dastro/garagehq-staging:latest
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
