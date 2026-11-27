@@ -1,8 +1,8 @@
 {
   "name": "GarageHQ",
   "source": "https://garagehq.deuxfleurs.fr/",
-  "docker_image": "dastro/garagehq-staging:latest",
-  "version": "latest",
+  "docker_image": "dastro/garagehq-staging@sha256:5bbdf9d503596251fa6f898a4da292a378b4c4201defd654b78583f652339ca3",
+  "version": "sha256-5bbdf9d5",
   "repository": "https://github.com/waskevin/tnas-app-garagehq",
   "architectures": [
     "linux/amd64",

@@ -1,6 +1,14 @@
 services:
   garagehq:
-    image: dastro/garagehq-staging:latest
+    image: dastro/garagehq-staging@sha256:5bbdf9d503596251fa6f898a4da292a378b4c4201defd654b78583f652339ca3
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+    ports:
+      - "3900"
+      - "3901"
+      - "3903"
+    volumes:
+      - ./garage.toml:/etc/garage.toml:ro
+      - ./data:/var/lib/garage/data
+      - ./meta:/var/lib/garage/meta
