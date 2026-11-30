@@ -1,6 +1,5 @@
 # GarageHQ for TerraMaster TOS
 
-
 ## 应用信息
 
 - 上游项目：https://garagehq.deuxfleurs.fr/
@@ -14,8 +13,6 @@ docker run -d --name garagehq --restart unless-stopped -e TZ=Asia/Shanghai dastr
 ```
 
 GarageHQ 需要挂载 `garage.toml` 配置文件，并持久化 `/var/lib/garage/data` 与 `/var/lib/garage/meta`；S3 API 使用容器 3900，管理 API 使用 3903。配置中的 RPC secret 仅作安装时示例，部署前必须替换。仓库不包含用户密码或访问令牌。
-
-## 状态
 
 ## 应用简介
 
